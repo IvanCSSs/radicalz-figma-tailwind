@@ -1,89 +1,40 @@
-import Image from 'next/image'
 import Link from 'next/link'
 
 export default function MainHeader() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-24 pb-16">
-      {/* Background Effects */}
-      <div className="absolute inset-0 pointer-events-none">
-        {/* Main background image */}
-        <Image
-          src="/background.png"
-          alt=""
-          fill
-          className="object-cover opacity-30"
-          priority
-        />
+    <header className="relative z-[1] overflow-x-hidden">
+      {/* Globe background effect */}
+      <div className="globe" />
 
-        {/* Gradient overlays */}
-        <div className="absolute inset-0 bg-gradient-to-b from-radicalz-dark via-transparent to-radicalz-dark" />
+      <div className="container flex flex-col min-h-screen py-[43px] md:py-[43px] pt-[150px] md:pt-[43px]">
+        {/* Spacer for navbar */}
+        <div className="flex-1 basis-1/2" />
 
-        {/* Radial glow effect */}
-        <div
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] opacity-30"
-          style={{
-            background: 'radial-gradient(50% 50% at 50% 50%, rgba(174, 42, 201, 0.4) 0%, rgba(174, 42, 201, 0) 100%)',
-          }}
-        />
-      </div>
-
-      {/* Animated Globe */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] opacity-20 animate-float">
-        <Image
-          src="/glowing-globe.png"
-          alt=""
-          fill
-          className="object-contain"
-        />
-      </div>
-
-      {/* Content */}
-      <div className="container relative z-10 text-center">
-        <div className="max-w-4xl mx-auto">
-          {/* Main Title */}
-          <h1 className="text-responsive-hero font-sharp-grotesk font-medium mb-6 leading-tight">
-            <span className="block text-white">RADICAL RESULTS</span>
-            <span className="block text-white">REQUIRE</span>
-            <span className="block gradient-text">RADICAL SOLUTIONS</span>
+        {/* Content */}
+        <div className="flex-1 basis-1/2 flex flex-col md:pt-[10%]">
+          <h1 className="text-white font-sharp-grotesk font-medium text-center text-[max(26px,min(5vw,60px))] leading-tight cursor-default m-0">
+            RADICAL RESULTS REQUIRE{' '}
+            <span className="bg-gradient-highlight bg-clip-text text-transparent">
+              RADICAL
+            </span>{' '}
+            SOLUTIONS
           </h1>
 
-          {/* Subtitle */}
-          <p className="text-radicalz-text-muted font-glacial text-lg md:text-xl max-w-2xl mx-auto mb-10">
-            We help e-commerce brands scale through data-driven email marketing,
-            automation, and SEO strategies that deliver measurable results.
+          <p className="pt-[37px] mx-auto max-w-[85%] md:max-w-[65%] text-[#c9bad1] font-glacial text-[max(14px,min(2vw,18px))] font-normal text-center">
+            While others follow yesterday's playbook, you'll be leading
+            tomorrow's market.
           </p>
 
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/contact" className="cta-button text-base px-8 py-4">
-              Get Started
-            </Link>
+          <div className="flex justify-center mt-8">
             <Link
-              href="/our-work"
-              className="inline-flex items-center gap-2 font-glacial text-white hover:text-radicalz-pink transition-colors duration-300"
+              href="/contact"
+              className="cta-button px-[58px] py-4 text-base md:px-8 md:py-4 hover:shadow-[0px_0px_8px_0px_rgba(230,109,255,1)] transition-shadow duration-200"
             >
-              View Our Work
-              <Image
-                src="/arrow.svg"
-                alt=""
-                width={16}
-                height={16}
-              />
+              LET'S CHAT
             </Link>
           </div>
         </div>
-
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
-          <Image
-            src="/mouse_icon.svg"
-            alt="Scroll down"
-            width={24}
-            height={36}
-            className="opacity-50"
-          />
-        </div>
       </div>
-    </section>
+    </header>
   )
 }
