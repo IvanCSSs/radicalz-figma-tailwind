@@ -1,48 +1,68 @@
-import Image from 'next/image'
+'use client'
 
-const partners = [
-  { name: 'Partner 1', logo: '/logo_placeholder.png' },
-  { name: 'Partner 2', logo: '/logo_placeholder.png' },
-  { name: 'Partner 3', logo: '/logo_placeholder.png' },
-  { name: 'Partner 4', logo: '/logo_placeholder.png' },
-  { name: 'Partner 5', logo: '/logo_placeholder.png' },
-  { name: 'Partner 6', logo: '/logo_placeholder.png' },
-]
+import { useEffect, useRef } from 'react'
 
 export default function PartnersList() {
+  const partnersListRef = useRef<HTMLUListElement>(null)
+
+  useEffect(() => {
+    const ref = partnersListRef.current
+    if (!ref) return
+
+    const listItems = Array.from(ref.children)
+    listItems.forEach((item) => {
+      const duplicatedItem = item.cloneNode(true) as HTMLElement
+      duplicatedItem.setAttribute('aria-hidden', 'true')
+      ref.appendChild(duplicatedItem)
+    })
+  }, [])
+
   return (
-    <section className="py-16 md:py-20 overflow-hidden">
-      <div className="container mb-10">
-        <h2 className="text-center font-glacial text-sm uppercase tracking-widest text-radicalz-text-muted">
-          Trusted by leading brands
-        </h2>
+    <div className="relative flex flex-col lg:flex-row items-center gap-[50px] py-[10px] pb-[100px] lg:overflow-hidden" style={{ clipPath: 'polygon(0% 0%, 200% 0%, 200% 100%, 0% 100%)' }}>
+      {/* Fade out gradient on right side (desktop only) */}
+      <div
+        className="hidden lg:block absolute top-1/2 right-[-10px] w-[20%] h-full -translate-y-full rotate-180 z-[1]"
+        style={{ backgroundImage: 'linear-gradient(269.97deg, rgba(11, 7, 19, 0) 0.03%, #0b0713 86.96%)' }}
+      />
+
+      {/* Title Section */}
+      <div className="flex-shrink-0 px-[10px] py-[5px] text-white font-sharp-grotesk bg-[#0f0a1d] text-[max(20px,min(3vw,26px))] font-medium text-center lg:text-left lg:pr-20 z-[3]">
+        BROUGHT SUCCESS TO
+        <br />
+        <span className="bg-gradient-highlight bg-clip-text text-transparent">
+          OVER 250 BRANDS
+        </span>
       </div>
 
-      {/* Infinite Scroll Container */}
-      <div className="relative">
-        {/* Gradient Masks */}
-        <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-radicalz-dark to-transparent z-10 pointer-events-none" />
-        <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-radicalz-dark to-transparent z-10 pointer-events-none" />
-
-        {/* Scrolling Track */}
-        <div className="flex animate-scroll hover:pause">
-          {/* First set of logos */}
-          {[...partners, ...partners].map((partner, index) => (
-            <div
-              key={index}
-              className="flex-shrink-0 mx-8 md:mx-12 w-32 md:w-40 h-16 flex items-center justify-center grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
-            >
-              <Image
-                src={partner.logo}
-                alt={partner.name}
-                width={120}
-                height={48}
-                className="max-w-full max-h-full object-contain"
-              />
-            </div>
-          ))}
-        </div>
+      {/* Scrolling Partners List */}
+      <div className="self-start flex-1 flex justify-center items-center lg:self-auto">
+        <ul
+          ref={partnersListRef}
+          className="flex items-center gap-[65px] w-[2000px] animate-partners-scroll hover:[animation-play-state:paused]"
+        >
+          <li className="flex-[0_0_auto]">
+            <img src="/logo_placeholder.png" alt="Partner logo" className="max-w-[130px]" />
+          </li>
+          <li className="flex-[0_0_auto]">
+            <img src="/logo_placeholder.png" alt="Partner logo" className="max-w-[130px]" />
+          </li>
+          <li className="flex-[0_0_auto]">
+            <img src="/logo_placeholder.png" alt="Partner logo" className="max-w-[130px]" />
+          </li>
+          <li className="flex-[0_0_auto]">
+            <img src="/logo_placeholder.png" alt="Partner logo" className="max-w-[130px]" />
+          </li>
+          <li className="flex-[0_0_auto]">
+            <img src="/logo_placeholder.png" alt="Partner logo" className="max-w-[130px]" />
+          </li>
+          <li className="flex-[0_0_auto]">
+            <img src="/logo_placeholder.png" alt="Partner logo" className="max-w-[130px]" />
+          </li>
+          <li className="flex-[0_0_auto]">
+            <img src="/logo_placeholder.png" alt="Partner logo" className="max-w-[130px]" />
+          </li>
+        </ul>
       </div>
-    </section>
+    </div>
   )
 }

@@ -1,5 +1,6 @@
 import MainHeader from '@/components/MainHeader'
 import Dashboard from '@/components/Dashboard'
+import Video from '@/components/Video'
 import OurApproach from '@/components/OurApproach'
 import Work from '@/components/Work'
 import PartnersList from '@/components/PartnersList'
@@ -11,11 +12,14 @@ export default function Home() {
     <>
       <MainHeader />
       <Dashboard />
+      <Video />
       <OurApproach />
       <Work />
       <PartnersList />
       <Calendly />
-      <Contact />
+      <div className="container pb-[100px]">
+        <Contact />
+      </div>
     </>
   )
 }

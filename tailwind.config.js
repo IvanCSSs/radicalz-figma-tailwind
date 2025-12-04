@@ -48,6 +48,8 @@ module.exports = {
         'scroll': 'scroll 20s linear infinite',
         'blur-pulse': 'blurPulse 3s ease-in-out infinite',
         'float': 'float 6s ease-in-out infinite',
+        'partners-scroll': 'partnersScroll 30s linear infinite',
+        'gradient-rotate': 'animatedgradient 5s linear infinite',
       },
       keyframes: {
         gradient: {
@@ -65,6 +67,16 @@ module.exports = {
         float: {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-20px)' },
+        },
+        partnersScroll: {
+          'to': { transform: 'translateX(calc(-50% - 32.5px))' },
+        },
+        animatedgradient: {
+          '0%': { backgroundPosition: '0% 0%' },
+          '25%': { backgroundPosition: '100% 0%' },
+          '50%': { backgroundPosition: '100% 100%' },
+          '75%': { backgroundPosition: '0% 100%' },
+          '100%': { backgroundPosition: '0% 0%' },
         },
       },
       maxWidth: {
