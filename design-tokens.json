@@ -1,0 +1,190 @@
+{
+  "colors": {
+    "radicalz-dark": {
+      "value": "#0d0818",
+      "type": "color",
+      "description": "Main dark background"
+    },
+    "radicalz-darker": {
+      "value": "#080411",
+      "type": "color",
+      "description": "Footer/darker sections"
+    },
+    "radicalz-purple": {
+      "value": "#4e1b99",
+      "type": "color",
+      "description": "Primary purple"
+    },
+    "radicalz-purple-light": {
+      "value": "#9000ff",
+      "type": "color",
+      "description": "Light purple accent"
+    },
+    "radicalz-purple-bright": {
+      "value": "#ae2ac9",
+      "type": "color",
+      "description": "Bright purple / gradient end"
+    },
+    "radicalz-purple-accent": {
+      "value": "#a618d8",
+      "type": "color",
+      "description": "Purple accent"
+    },
+    "radicalz-pink": {
+      "value": "#ff4fb4",
+      "type": "color",
+      "description": "Primary pink accent"
+    },
+    "radicalz-pink-light": {
+      "value": "#e66dff",
+      "type": "color",
+      "description": "Light pink"
+    },
+    "radicalz-pink-soft": {
+      "value": "#f5d8ff",
+      "type": "color",
+      "description": "Soft pink for highlights"
+    },
+    "text-white": {
+      "value": "#ffffff",
+      "type": "color",
+      "description": "Primary text color"
+    },
+    "text-muted": {
+      "value": "rgba(255, 255, 255, 0.6)",
+      "type": "color",
+      "description": "Muted/secondary text"
+    },
+    "text-soft": {
+      "value": "#c9bad1",
+      "type": "color",
+      "description": "Soft text color"
+    }
+  },
+  "gradients": {
+    "gradient-primary": {
+      "value": "linear-gradient(90deg, #4e1b99 0%, #ae2ac9 100%)",
+      "type": "gradient",
+      "description": "Primary button/CTA gradient"
+    },
+    "gradient-highlight": {
+      "value": "linear-gradient(103.5deg, #ff4fb4 -4.69%, #8919b0 49.94%, #a618d8 95.55%)",
+      "type": "gradient",
+      "description": "Text highlight gradient"
+    },
+    "gradient-border": {
+      "value": "linear-gradient(103.5deg, rgba(218, 74, 186, 0.41) -4.69%, rgba(187, 179, 204, 0.07) 25.84%, rgba(177, 161, 209, 0.12) 50.3%, rgba(169, 145, 214, 0.12) 75.5%, rgba(155, 121, 221, 0.57) 95.55%)",
+      "type": "gradient",
+      "description": "Subtle border gradient for cards"
+    }
+  },
+  "typography": {
+    "font-heading": {
+      "value": "Sharp Grotesk",
+      "type": "fontFamily",
+      "description": "Headings and titles"
+    },
+    "font-body": {
+      "value": "Glacial Indifference",
+      "type": "fontFamily",
+      "description": "Body text and labels"
+    },
+    "font-size-hero": {
+      "value": "64px",
+      "type": "fontSize",
+      "description": "Hero title size (desktop)"
+    },
+    "font-size-title": {
+      "value": "48px",
+      "type": "fontSize",
+      "description": "Section titles"
+    },
+    "font-size-subtitle": {
+      "value": "24px",
+      "type": "fontSize",
+      "description": "Subtitles"
+    },
+    "font-size-body": {
+      "value": "16px",
+      "type": "fontSize",
+      "description": "Body text"
+    },
+    "font-size-small": {
+      "value": "14px",
+      "type": "fontSize",
+      "description": "Small text/labels"
+    },
+    "font-size-xs": {
+      "value": "12px",
+      "type": "fontSize",
+      "description": "Extra small text"
+    }
+  },
+  "spacing": {
+    "container-max-width": {
+      "value": "1293px",
+      "type": "dimension",
+      "description": "Max container width"
+    },
+    "section-padding-y": {
+      "value": "128px",
+      "type": "dimension",
+      "description": "Vertical section padding (desktop)"
+    },
+    "section-padding-y-mobile": {
+      "value": "80px",
+      "type": "dimension",
+      "description": "Vertical section padding (mobile)"
+    },
+    "card-padding": {
+      "value": "24px",
+      "type": "dimension",
+      "description": "Card internal padding"
+    },
+    "gap-sm": {
+      "value": "8px",
+      "type": "dimension"
+    },
+    "gap-md": {
+      "value": "16px",
+      "type": "dimension"
+    },
+    "gap-lg": {
+      "value": "24px",
+      "type": "dimension"
+    },
+    "gap-xl": {
+      "value": "32px",
+      "type": "dimension"
+    }
+  },
+  "borderRadius": {
+    "card": {
+      "value": "12px",
+      "type": "borderRadius",
+      "description": "Card corners"
+    },
+    "button": {
+      "value": "40px",
+      "type": "borderRadius",
+      "description": "Button corners (pill shape)"
+    },
+    "input": {
+      "value": "12px",
+      "type": "borderRadius",
+      "description": "Input field corners"
+    },
+    "tag": {
+      "value": "9999px",
+      "type": "borderRadius",
+      "description": "Tag/badge corners (full round)"
+    }
+  },
+  "effects": {
+    "blur-card": {
+      "value": "8px",
+      "type": "blur",
+      "description": "Backdrop blur for glass cards"
+    }
+  }
+}
